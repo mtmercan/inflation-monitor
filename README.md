@@ -1,4 +1,6 @@
-# Türkiye Inflation Monitor v3.1
+# Türkiye Inflation Monitor v3.1.1
+v3.1.1 (1 January 2027): the app no longer waits on a slow or failed connection when it opens. After 2.5 seconds it shows the saved copy. Forecasts and data are unchanged.
+
 v3.1 (1 January 2027): government price and tax decisions, with the assumption used and the likely direct effect on monthly CPI, for the forecast month and the month after. Forecasts are unchanged.
 
 v3.0 (1 January 2027): redesigned default view with five tabs (Today, Drivers, Trend, Prices, More). The earlier layout is kept as the classic view: More → Use the classic view. The choice is stored on the device (`tr-view`). Forecasts are unchanged.
@@ -37,4 +39,4 @@ The optional `dataQuality` snapshot object is vintage-bound: `month`, `snapshotA
 Direct means eligible comparable observed price changes or verified tariff changes; proxy means a primarily indirect indicator; imputed means model/rule-based missing price estimates. Assign mixed classes by documented effective-weight allocation without double counting. Unclassified represents weight not yet classified.
 `auditAsOf` must be supplied when coverage is measured. Checks use keys window, matched, promotions, aggregation, weights, classification, provenance with statuses pass, fail, not_assessed, not_applicable; evaluated checks require evidence. Compliance is the unweighted share of applicable checks passed, and displayed only once every applicable check is evaluated. No coverage values or compliance score are fabricated for the archived December forecast.
 `sourceAccess` records the separate 25 Dec 2026 connectivity test. The app displays the embedded operational test independent of the imported forecast snapshot. Grocery candidate sources are not incorporated into Model B.
-Service worker cache updated for v3.1; deploy `index.html`, `snapshot.json`, `collection.json`, `sw.js` and `README.md` together. The app remains a research snapshot, not a live data collector. Reopen after installation to pick up the refreshed cache.
+Service worker cache updated for v3.1.1; deploy `index.html`, `snapshot.json`, `collection.json`, `sw.js` and `README.md` together. The app remains a research snapshot, not a live data collector. Reopen after installation to pick up the refreshed cache.
