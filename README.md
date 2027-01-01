@@ -1,4 +1,6 @@
-# Türkiye Inflation Monitor v3.0
+# Türkiye Inflation Monitor v3.1
+v3.1 (1 January 2027): government price and tax decisions, with the assumption used and the likely direct effect on monthly CPI, for the forecast month and the month after. Forecasts are unchanged.
+
 v3.0 (1 January 2027): redesigned default view with five tabs (Today, Drivers, Trend, Prices, More). The earlier layout is kept as the classic view: More → Use the classic view. The choice is stored on the device (`tr-view`). Forecasts are unchanged.
 
 v2.6 (1 January 2027): daily price collection, CPI weight coverage and a comparison with TurkStat's collection rules in Monitor. Forecasts are unchanged.
@@ -17,6 +19,9 @@ The app opens with the snapshot embedded in `index.html`, then loads `snapshot.j
 
 Deploy index.html, manifest.webmanifest, sw.js, snapshot.json and the two icons to the same HTTPS directory. GitHub Pages: replace these files in the existing deployment and refresh. Original prior releases remain unchanged.
 
+## Government prices and taxes
+`snapshot.policy.items` lists decisions by CPI month: `kind` (`policy` or `company`), `status`, `treatment` (`included`, `not_included`, `no_forecast_yet`), `assumption`, `impact` (`central`, `low`, `high`, in percentage points, or null), `method` and source. Direct effects only. Items never change a frozen forecast.
+
 ## Daily price collection
 `collection.json` is a separate file with the month's collection days, source status, indicator prices, matched price changes and weight coverage. The app reads it on every start, so a daily update replaces only this file. It contains summaries, not the raw price list. An invalid file is ignored.
 
@@ -32,4 +37,4 @@ The optional `dataQuality` snapshot object is vintage-bound: `month`, `snapshotA
 Direct means eligible comparable observed price changes or verified tariff changes; proxy means a primarily indirect indicator; imputed means model/rule-based missing price estimates. Assign mixed classes by documented effective-weight allocation without double counting. Unclassified represents weight not yet classified.
 `auditAsOf` must be supplied when coverage is measured. Checks use keys window, matched, promotions, aggregation, weights, classification, provenance with statuses pass, fail, not_assessed, not_applicable; evaluated checks require evidence. Compliance is the unweighted share of applicable checks passed, and displayed only once every applicable check is evaluated. No coverage values or compliance score are fabricated for the archived December forecast.
 `sourceAccess` records the separate 25 Dec 2026 connectivity test. The app displays the embedded operational test independent of the imported forecast snapshot. Grocery candidate sources are not incorporated into Model B.
-Service worker cache updated for v3.0; deploy `index.html`, `snapshot.json`, `collection.json`, `sw.js` and `README.md` together. The app remains a research snapshot, not a live data collector. Reopen after installation to pick up the refreshed cache.
+Service worker cache updated for v3.1; deploy `index.html`, `snapshot.json`, `collection.json`, `sw.js` and `README.md` together. The app remains a research snapshot, not a live data collector. Reopen after installation to pick up the refreshed cache.
