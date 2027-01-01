@@ -1,0 +1,188 @@
+{
+ "schema": 1,
+ "month": "2027-01",
+ "updated": "2027-01-01T18:05:17+03:00",
+ "window": [
+  1,
+  24
+ ],
+ "days": [
+  {
+   "date": "2027-01-01",
+   "status": "complete",
+   "prices": 2566,
+   "records": 2574,
+   "missing": []
+  }
+ ],
+ "sources": [
+  {
+   "id": "akaryakit",
+   "name": "Pump prices",
+   "date": "2027-01-01",
+   "daily": true,
+   "status": "ok",
+   "records": 14,
+   "priced": 14
+  },
+  {
+   "id": "altin",
+   "name": "Gold",
+   "date": "2027-01-01",
+   "daily": true,
+   "status": "ok",
+   "records": 5,
+   "priced": 5
+  },
+  {
+   "id": "migros",
+   "name": "Migros fixed products",
+   "date": "2027-01-01",
+   "daily": true,
+   "status": "ok",
+   "records": 49,
+   "priced": 42
+  },
+  {
+   "id": "sok",
+   "name": "ŞOK category pages",
+   "date": "2027-01-01",
+   "daily": true,
+   "status": "ok",
+   "records": 623,
+   "priced": 623
+  },
+  {
+   "id": "giyim",
+   "name": "Clothing and footwear",
+   "date": "2027-01-01",
+   "daily": false,
+   "status": "ok",
+   "records": 1191,
+   "priced": 1190
+  },
+  {
+   "id": "lokanta",
+   "name": "Restaurant menus",
+   "date": "2027-01-01",
+   "daily": false,
+   "status": "ok",
+   "records": 222,
+   "priced": 222
+  },
+  {
+   "id": "dayanikli",
+   "name": "Appliances and phones",
+   "date": "2027-01-01",
+   "daily": false,
+   "status": "ok",
+   "records": 41,
+   "priced": 41
+  },
+  {
+   "id": "kira",
+   "name": "Asking rents",
+   "date": "2027-01-01",
+   "daily": false,
+   "status": "ok",
+   "records": 429,
+   "priced": 429
+  }
+ ],
+ "prices": [
+  {
+   "name": "Petrol",
+   "unit": "TL/litre",
+   "date": "2027-01-01",
+   "latest": 77.5,
+   "average": 77.5,
+   "days": 1
+  },
+  {
+   "name": "Diesel",
+   "unit": "TL/litre",
+   "date": "2027-01-01",
+   "latest": 84.4,
+   "average": 84.4,
+   "days": 1
+  },
+  {
+   "name": "Autogas (LPG)",
+   "unit": "TL/litre",
+   "date": "2027-01-01",
+   "latest": 46.2,
+   "average": 46.2,
+   "days": 1
+  },
+  {
+   "name": "Gram gold, selling price",
+   "unit": "TL/gram",
+   "date": "2027-01-01",
+   "latest": 6082.0,
+   "average": 6082.0,
+   "days": 1
+  }
+ ],
+ "matched": [
+  {
+   "id": "migros",
+   "name": "Migros fixed products",
+   "from": "2026-12-24",
+   "to": "2027-01-01",
+   "n": 39,
+   "base": 42,
+   "change": -0.73,
+   "changed": 3
+  },
+  {
+   "id": "giyim",
+   "name": "Clothing and footwear",
+   "from": "2026-12-24",
+   "to": "2027-01-01",
+   "n": 1106,
+   "base": 1414,
+   "change": -2.24,
+   "changed": 88
+  },
+  {
+   "id": "dayanikli",
+   "name": "Appliances and phones",
+   "from": "2026-12-24",
+   "to": "2027-01-01",
+   "n": 40,
+   "base": 49,
+   "change": 1.09,
+   "changed": 2
+  },
+  {
+   "id": "lokanta",
+   "name": "Restaurant menus",
+   "from": "2026-12-24",
+   "to": "2027-01-01",
+   "n": 208,
+   "base": 208,
+   "change": 0.0,
+   "changed": 0
+  }
+ ],
+ "coverage": {
+  "observed": 44.45,
+  "proxy": 7.15,
+  "none": 48.4,
+  "subclasses": 55,
+  "total": 174,
+  "unknown": []
+ },
+ "improvements": [
+  {
+   "date": "2027-01-01",
+   "source": "ŞOK",
+   "text": "Eleven category pages added with fixed product codes."
+  },
+  {
+   "date": "2027-01-01",
+   "source": "Pump prices",
+   "text": "RPET and Petrol Ofisi price pages added: Istanbul from both, Ankara and İzmir from RPET."
+  }
+ ]
+}
