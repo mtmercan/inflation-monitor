@@ -166,14 +166,34 @@
   }
  ],
  "coverage": {
-  "observed": 44.45,
+  "observed": 47.32,
   "proxy": 7.15,
-  "none": 48.4,
-  "subclasses": 55,
+  "none": 45.52,
+  "subclasses": 65,
   "total": 174,
   "unknown": []
  },
  "improvements": [
+  {
+   "date": "2027-01-01",
+   "source": "ŞOK",
+   "text": "Product matching reviewed and corrected, for example pastries, snacks and soaps that had been placed in the wrong food groups. 65 subclasses now have at least one price."
+  },
+  {
+   "date": "2027-01-01",
+   "source": "Pump prices",
+   "text": "Petrol, diesel and LPG are now filed under the correct CPI subclasses."
+  },
+  {
+   "date": "2027-01-01",
+   "source": "ŞOK",
+   "text": "All 623 products matched to CPI subclasses by name."
+  },
+  {
+   "date": "2027-01-01",
+   "source": "Daily collection",
+   "text": "Products found without a price are now counted separately for each source."
+  },
   {
    "date": "2027-01-01",
    "source": "ŞOK",
