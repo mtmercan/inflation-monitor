@@ -1,4 +1,4 @@
-const CACHE='inflation-monitor-20270101-v3.1.1';
+const CACHE='inflation-monitor-20270102-v3.2';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./snapshot.json','./collection.json'];
 // Opening the app must never wait on a slow network: after these limits the saved copy is shown.
 const PAGE_WAIT=2500,FILE_WAIT=6000;
